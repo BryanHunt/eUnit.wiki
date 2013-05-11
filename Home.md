@@ -1,7 +1,7 @@
 Introduction
 ------------
 
-This project provides a framework that makes working with OSGi services in a JUnit integration test easier.  Several JUnit rules are provided for locating and configuring OSGi services.
+This project provides a framework that makes working with OSGi services in a [JUnit](http://junit.org) integration test easier.  Several JUnit rules are provided for locating and configuring OSGi services.
 
 License
 -------
