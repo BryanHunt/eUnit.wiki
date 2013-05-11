@@ -1,1 +1,35 @@
-Welcome to the eUnit wiki!
+Introduction
+------------
+
+This project provides a framework that makes working with OSGi services in a JUnit integration test easier.
+
+License
+-------
+
+This project is licensed under [Eclipse Public License 1.0](http://www.eclipse.org/legal/epl-v10.html)
+
+Installation
+-------------------------
+
+* [p2 repositories](http://bryanhunt.github.com/eUnit/)
+
+Documentation
+-------------
+
+* [[Install Guide]]
+* [[User Guide]]
+* [[Release Notes]]
+
+Community
+---------
+
+Coming soon.
+
+Contributing
+------------
+
+Contributions of any type are greatly appreciated.  Please see the [[Development]] page for setting up your development environment.  Here are the top tasks that could use some help:
+
+* Improve the documentation
+* Convert to [Bndtools](http://bndtools.org)
+* Set up builds on [Travis CI](https://travis-ci.org)
