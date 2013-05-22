@@ -8,11 +8,10 @@ License
 
 This project is licensed under [Eclipse Public License 1.0](http://www.eclipse.org/legal/epl-v10.html)
 
-Installation
+Repositories
 -------------------------
 
-* p2 repositories
-    +  [1.0.0](http://bryanhunt.github.com/eUnit/releases/1.0.0/)
+* [v1.0.0](http://bryanhunt.github.com/eUnit/releases/1.0.0/)
 
 Documentation
 -------------
