@@ -12,7 +12,7 @@ Installation
 -------------------------
 
 * p2 repositories
-**  [1.0.0](http://bryanhunt.github.com/eUnit/releases/1.0.0/)
+    +  [1.0.0](http://bryanhunt.github.com/eUnit/releases/1.0.0/)
 
 Documentation
 -------------
