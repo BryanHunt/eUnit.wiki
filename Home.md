@@ -16,7 +16,7 @@ Repositories are available for both [p2](http://www.eclipse.org/equinox/p2/) and
 * [v1.0.0](http://bryanhunt.github.com/eUnit/releases/1.0.0/)
 
 ### Bndtools
-* [v1.0.0](http://bryanhunt.github.com/eUnit/releases/1.0.0/repository.xml.gz)
+* [v1.0.0](http://bryanhunt.github.com/eUnit/releases/1.0.0/index.xml.gz)
 
 Documentation
 -------------
