@@ -11,7 +11,8 @@ This project is licensed under [Eclipse Public License 1.0](http://www.eclipse.o
 Repositories
 -------------------------
 
-* [v1.0.0](http://bryanhunt.github.com/eUnit/releases/1.0.0/)
+* [v1.0.0 p2](http://bryanhunt.github.com/eUnit/releases/1.0.0/)
+* [v1.0.0 bnd](http://bryanhunt.github.com/eUnit/releases/1.0.0/repository.xml.gz)
 
 Documentation
 -------------
