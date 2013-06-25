@@ -10,6 +10,7 @@ This project is licensed under [Eclipse Public License 1.0](http://www.eclipse.o
 
 Repositories
 -------------------------
+Repositories are available for both p2 and Bndtools.  Right-click on the appropriate link, choose Copy Link, and paste the URL into the corresponding repository tool.
 
 ### p2
 * [v1.0.0](http://bryanhunt.github.com/eUnit/releases/1.0.0/)
