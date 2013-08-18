@@ -36,6 +36,8 @@ Check **eUnit** then click **Finish**
 
 ![](http://bryanhunt.github.io/eUnit/web/install/target_definition_4.png)
 
+###Set the target platform
+
 * Save the target definition file
 * Click **Set as Target Platform** in the editor
 
