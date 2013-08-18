@@ -8,6 +8,7 @@ p2/PDE
 Create a new target file, add the p2 repository, and set as the current target platform.
 
 * Select File -> New -> Target Definition
+http://bryanhunt.github.io/eUnit/web/install/target_definition_1.png
 * Click **Next**
 * Select the project to contain the target file, give the file a name.target, and click **Finish**
 
