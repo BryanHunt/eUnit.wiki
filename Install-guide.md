@@ -16,9 +16,9 @@ p2/PDE
 
 ![](http://bryanhunt.github.io/eUnit/web/install/target_definition_2.png)
 
-eUnit depends on JUnit and Hamcrest.  You may use any p2 repository for those dependencies, or you may use my 3rd party library repository.
-
 ###Add the dependencies
+
+eUnit depends on JUnit and Hamcrest.  You may use any p2 repository for those dependencies, or you may use my 3rd party library repository.
 
 * In the target editor, click **Add...**
 * Select **Software Site** and click **Next**
