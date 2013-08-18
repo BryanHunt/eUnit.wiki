@@ -1,6 +1,15 @@
 Bndtools
 --------
 
+Open the build.bnd file in the cnf project and add an Indexed Repository for eUnit with the URL: http://bryanhunt.github.com/eUnit/releases/1.0.0/index.xml.gz (use the URL for the appropriate relsease version).
+
+It may be easier to use the Source tab to make the changes since you will probably want to include ${ext.repositories.-plugin} and my 3rd party libraries.  For example:
+
+```java
+-plugin: ${ext.repositories.-plugin},\
+	aQute.bnd.deployer.repository.FixedIndexedRepo;name=3p2;locations=http://bryanhunt.github.com/3rd-party-libs/index.xml.gz,\
+	aQute.bnd.deployer.repository.FixedIndexedRepo;name=eUnit;locations=http://bryanhunt.github.com/eUnit/releases/1.0.0/index.xml.gz
+```
 
 p2/PDE
 ------
@@ -31,7 +40,7 @@ eUnit depends on JUnit and Hamcrest.  You may use any p2 repository for those de
 
 * In the target editor, click **Add...**
 * Select **Software Site** then click **Next**
-* Work with: http://bryanhunt.github.com/eUnit/releases/1.0.0/ (use the link for the appropriate relsease version) and press **Return**
+* Work with: http://bryanhunt.github.com/eUnit/releases/1.0.0/ (use the URL for the appropriate relsease version) and press **Return**
 Check **eUnit** then click **Finish**
 
 ![](http://bryanhunt.github.io/eUnit/web/install/target_definition_4.png)
