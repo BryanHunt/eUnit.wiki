@@ -5,7 +5,7 @@ Open the build.bnd file in the cnf project and add an Indexed Repository for eUn
 
 It may be easier to use the Source tab to make the changes since you will probably want to include ${ext.repositories.-plugin} and my 3rd party libraries.  For example:
 
-```java
+```properties
 -plugin: ${ext.repositories.-plugin},\
 	aQute.bnd.deployer.repository.FixedIndexedRepo;name=3p2;locations=http://bryanhunt.github.com/3rd-party-libs/index.xml.gz,\
 	aQute.bnd.deployer.repository.FixedIndexedRepo;name=eUnit;locations=http://bryanhunt.github.com/eUnit/releases/1.0.0/index.xml.gz
