@@ -5,7 +5,7 @@ Bndtools
 p2/PDE
 ------
 
-Create a new target file, add the p2 repository, and set as the current target platform.
+###Create a target definition
 
 * Select File -> New -> Target Definition
 
