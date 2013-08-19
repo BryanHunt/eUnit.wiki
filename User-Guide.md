@@ -9,7 +9,7 @@ public ServiceLocator<LogService> logServiceLocator = new ServiceLocator<LogServ
 
 private LogService logService;
 
-public TestSystem
+public SystemTest
 {
   @Before
   public void setUp()
