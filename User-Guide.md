@@ -25,7 +25,7 @@ ServiceConfigurator
 Some OSGi services require configuration properties.  The _ServiceConfigurator_ is an extension of the JUnit _ServiceLocator_ **@Rule** for supplying those properties.  You use the rule in your test as follows:
 
 ```java
-static private Hashtable<String, Object> serviceProperties = new Hashtable<String, Object>
+private static Hashtable<String, Object> serviceProperties = new Hashtable<String, Object>
 
 static
 {
