@@ -33,7 +33,7 @@ static
 }
 
 @Rule
-public ServiceLocator<UserService> userServiceLocator = new ServiceConfigurator<UserService>(UserService.class, "org.example.userService", );
+public ServiceLocator<UserService> userServiceLocator = new ServiceConfigurator<UserService>(UserService.class, "org.example.userService", serviceProperties);
 
 private UserService userService;
 
