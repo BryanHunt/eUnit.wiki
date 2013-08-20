@@ -29,7 +29,7 @@ Documentation
 Community
 ---------
 
-Coming soon.
+A [eUnit-users Google Group](https://groups.google.com/forum/#!forum/eunit-users) is available for community discussions.
 
 Contributing
 ------------
