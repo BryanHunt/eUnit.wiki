@@ -1,7 +1,7 @@
 Introduction
 ------------
 
-This project provides a framework that makes working with OSGi services in a [JUnit](http://junit.org) integration test easier.
+This project provides a framework that makes working with [OSGi](http://www.osgi.org) services in a [JUnit](http://junit.org) integration test easier.
 
 License
 -------
