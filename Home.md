@@ -31,5 +31,4 @@ Contributing
 Contributions of any type are greatly appreciated.  Please see the [[Development]] page for setting up your development environment.  Here are the top tasks that could use some help:
 
 * Improve the documentation
-* Convert to [Bndtools](http://bndtools.org)
 * Set up builds on [Travis CI](https://travis-ci.org)
